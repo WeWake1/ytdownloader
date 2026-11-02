@@ -22,7 +22,7 @@ version = 0.1
 # default. `requests` was pulling charset-normalizer transitively, which failed
 # to cross-compile, so it is omitted rather than pinned around. certifi is kept
 # because yt-dlp uses it for CA certificates when present.
-requirements = python3,kivy,openssl,certifi,yt-dlp==2026.10.21,ffmpeg,androidstorage4kivy,pyjnius
+requirements = python3,kivy,openssl,certifi,yt-dlp==2026.10.26,ffmpeg,androidstorage4kivy,pyjnius
 
 orientation = portrait
 fullscreen = 0
